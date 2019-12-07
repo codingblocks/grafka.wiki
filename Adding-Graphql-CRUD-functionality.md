@@ -10,6 +10,8 @@ The definition for the "KafkaConnect" entity maps to the [KafkaConnect.kt](https
 
 The definitions in the Query and Mutation types map to the [KafkaConnectResolver](https://github.com/codingblocks/grafka/pull/27/files#diff-141aff17e89d8251bc1ffc812d71e083). The function names and arguments are wired implicitly, so they must exactly match the definition in *schema.graphqls*. There is probably some way to explicitly associate via annotations too. Note that KafkaConnectResolver implements GraphQLQueryResolver and GraphQLMutationResolver, it doesn't implement any behavior but these implementations are required for the wiring.
 
+The [persistence layer](https://github.com/codingblocks/grafka/pull/27/files#diff-01e620fa832b2cbcd7c3e94de4a0a246) is standard Spring fare, utilizing the annotations in the [KafkaConnectConfig.kt](https://github.com/codingblocks/grafka/pull/27/files#diff-f29b9a5889ce3bf719c211649280b9cb) class. Tables are automatically created by default, as configured in the application properties.
+
 ## Sample Queries
 Create a new Connect object, and return the new object with it's generated id:
 ```graphql
