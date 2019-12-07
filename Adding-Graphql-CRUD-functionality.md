@@ -56,7 +56,7 @@ mutation {
 Finally, you can delete a connect instance:
 ```graphql
 mutation {
-  deleteConnect(connectId:"07a77bc0-3f9b-4a69-a5f8-2a56e2fb727c")
+  deleteConnect(connectId:"your-id-here")
 }
 ```
 
