@@ -34,6 +34,9 @@ A topic is a named queue of messages. Topics have many possible configurations, 
 ## Message
 A message consists of a few different parts, an optional Key, timestamp, and finally the Value which holds the message payload. A message may be encoded in a variety of ways, and it's up to the producers and consumers to agree on this encoding.
 
+## Kafka Connect
+Connect is a framework built-on top of a Kafka cluster that provides the ability to create and run basic producer/consumer functionality for common tasks.
+
 ## Schema Registry
 It's common for Kafka messages to be encoded using [Apache Avro](https://dev.to/_codingblocks/why-avro-4dkc). This reduces message size, has a built in mechanism for schema evolution, and has additional flexibility in terms of delivery. This strategy, however, relies on producers and consumers agreeing on known schema. The schema registry is responsible for maintaining versioned copies of these schema, so that producers and consumers can stay in sync.
 
