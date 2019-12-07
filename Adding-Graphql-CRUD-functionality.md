@@ -66,3 +66,5 @@ TODO: Add link to wiki showing how to relate entities...once it's written!
 [Connect](https://docs.confluent.io/current/connect/index.html) is a framework built-on top of Kafka that provides basic input and output functionality. This pull request adds support for adding the necessary configurations for (eventual) integration.
 
 There are numerous available configurations, so the plan is just to passthrough any text that the user passes to the environment.
+
+Read more about the Kafka architecture as it relates to grafka in the wiki: https://github.com/codingblocks/grafka/wiki/Terminology
